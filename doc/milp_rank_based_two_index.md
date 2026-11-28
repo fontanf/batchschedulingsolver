@@ -132,11 +132,11 @@ The solution is built by taking, for each batch $k$ with $y_{ki} = 1$, its start
 
 ## Solver
 
-The model is solved with the default options of the solver and the time limit of the parameters. The solutions found by the solver are reported as they are found (when they improve the current one), and the bound of the solver, rounded up, is reported as the makespan bound. HiGHS writes its log to `highs.log` in the working directory.
+The model is solved with the default options of the solver and the time limit of the parameters, except, with HiGHS, a relative gap of 0 and an absolute gap just below 1: the objective values are integers, so an absolute gap below 1 proves optimality. With the default relative gap of HiGHS (1e-4), HiGHS 1.16.0 doesn't terminate within an hour on some small test instances (`makespan_parallel/makespan_n5x5x1_s0` and `_s1` with the two-index model), whose optimal solution it finds at once. The solutions found by the solver are reported as they are found (when they improve the current one), and the bound of the solver, rounded up, is reported as the makespan bound. HiGHS writes its log to `highs.log` in the working directory.
 
 ## Optimality
 
-Exact for $1, P_m \mid \text{p-batch}, B_i, \text{size}\_j (, r_j) \mid C_{\max}$: when the solver terminates, the bound equals the value of the solution and the output reports `"Optimal": true`. Otherwise (time limit), the output contains the best solution and the best bound found. The solver stops with its default relative gap (`1e-4` for HiGHS), so on instances with large objective values, the bound may be slightly below the value of the solution.
+Exact for $1, P_m \mid \text{p-batch}, B_i, \text{size}\_j (, r_j) \mid C_{\max}$: when the solver terminates, the bound equals the value of the solution and the output reports `"Optimal": true`. Otherwise (time limit), the output contains the best solution and the best bound found. With CBC and Xpress, the solver stops with its default relative gap, so on instances with large objective values, the bound may be slightly below the value of the solution.
 
 ## Comparison with the three-index models
 

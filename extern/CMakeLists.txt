@@ -33,6 +33,17 @@ FetchContent_Declare(
     EXCLUDE_FROM_ALL)
 FetchContent_MakeAvailable(optimizationtools)
 
+# Fetch HiGHS before mathoptsolverscmake, so that its version is used
+# instead of the one of mathoptsolverscmake.
+if(BATCHSCHEDULINGSOLVER_USE_HIGHS)
+    set(BUILD_SHARED_LIBS OFF)
+    FetchContent_Declare(
+        highs
+        URL https://github.com/ERGO-Code/HiGHS/archive/refs/tags/v1.16.0.zip
+        EXCLUDE_FROM_ALL)
+    FetchContent_MakeAvailable(highs)
+endif()
+
 # Fetch fontanf/mathoptsolverscmake.
 if(BATCHSCHEDULINGSOLVER_USE_CLP)
     set(MATHOPTSOLVERSCMAKE_USE_CLP ON)
