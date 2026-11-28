@@ -70,36 +70,43 @@ $1 \mid \text{p-batch}, B, \text{size}\_j, r_j, \text{incompatible} \mid C_{\max
 
 $1 \mid \text{p-batch}, B, \text{size}\_j \mid \sum C_j$
 * [MILP, three-index](doc/milp_rank_based_three_index.md) `--algorithm milp-rank-based-three-index` (exact)
+* [MILP, set-partitioning](doc/milp_set_partitioning.md) `--algorithm milp-set-partitioning` (exact; small batches or many families)
 * [Tree search](doc/tree_search.md) `--algorithm tree-search` (exact; beam search on large instances)
 * [Column generation](doc/column_generation.md) `--algorithm column-generation` (heuristic: limited discrepancy search, with the bound of the linear relaxation)
 * [Local search](doc/local_search.md) `--algorithm local-search` (heuristic)
 
 $1 \mid \text{p-batch}, B, \text{size}\_j \mid \sum w_j C_j$
 * [MILP, three-index](doc/milp_rank_based_three_index.md) `--algorithm milp-rank-based-three-index` (exact)
+* [MILP, set-partitioning](doc/milp_set_partitioning.md) `--algorithm milp-set-partitioning` (exact; small batches or many families)
 * [Tree search](doc/tree_search.md) `--algorithm tree-search` (exact; beam search on large instances)
 * [Column generation](doc/column_generation.md) `--algorithm column-generation` (heuristic: limited discrepancy search, with the bound of the linear relaxation)
 * [Local search](doc/local_search.md) `--algorithm local-search` (heuristic)
 
 $1 \mid \text{p-batch}, B, \text{size}\_j, r_j \mid \sum w_j C_j$
 * [MILP, three-index](doc/milp_rank_based_three_index.md) `--algorithm milp-rank-based-three-index` (exact)
+* [MILP, set-partitioning](doc/milp_set_partitioning.md) `--algorithm milp-set-partitioning` (exact; small batches or many families)
 * [Tree search](doc/tree_search.md) `--algorithm tree-search` (exact; beam search on large instances)
 * [Local search](doc/local_search.md) `--algorithm local-search` (heuristic)
 
 $1 \mid \text{p-batch}, B, \text{size}\_j, \text{incompatible} \mid \sum w_j C_j$
+* [MILP, set-partitioning](doc/milp_set_partitioning.md) `--algorithm milp-set-partitioning` (exact; small batches or many families)
 * [Column generation](doc/column_generation.md) `--algorithm column-generation` (heuristic: limited discrepancy search, with the bound of the linear relaxation)
 * [Local search](doc/local_search.md) `--algorithm local-search` (heuristic)
 
 $1 \mid \text{p-batch}, B, \text{size}\_j, r_j, \text{incompatible} \mid \sum w_j C_j$
+* [MILP, set-partitioning](doc/milp_set_partitioning.md) `--algorithm milp-set-partitioning` (exact; small batches or many families)
 * [Local search](doc/local_search.md) `--algorithm local-search` (heuristic)
 
 #### Objective total tardiness
 
 $1 \mid \text{p-batch}, B, \text{size}\_j, r_j \mid \sum w_j T_j$
 * [MILP, three-index](doc/milp_rank_based_three_index.md) `--algorithm milp-rank-based-three-index` (exact)
+* [MILP, set-partitioning](doc/milp_set_partitioning.md) `--algorithm milp-set-partitioning` (exact; small batches or many families)
 * [Tree search](doc/tree_search.md) `--algorithm tree-search` (exact; beam search on large instances)
 * [Local search](doc/local_search.md) `--algorithm local-search` (heuristic)
 
 $1 \mid \text{p-batch}, B, \text{size}\_j, r_j, \text{incompatible} \mid \sum w_j T_j$
+* [MILP, set-partitioning](doc/milp_set_partitioning.md) `--algorithm milp-set-partitioning` (exact; small batches or many families)
 * [Local search](doc/local_search.md) `--algorithm local-search` (heuristic)
 
 #### Objective maximum lateness
@@ -149,16 +156,19 @@ $R_m \mid \text{p-batch}, B_i, \text{size}\_j, r_j, \text{incompatible} \mid C_{
 
 $P_m \mid \text{p-batch}, B, \text{size}\_j \mid \sum C_j$
 * [MILP, three-index](doc/milp_rank_based_three_index.md) `--algorithm milp-rank-based-three-index` (exact)
+* [MILP, set-partitioning](doc/milp_set_partitioning.md) `--algorithm milp-set-partitioning` (exact; small batches or many families)
 * [Tree search](doc/tree_search.md) `--algorithm tree-search` (exact; beam search on large instances)
 * [Local search](doc/local_search.md) `--algorithm local-search` (heuristic)
 
 $P_m \mid \text{p-batch}, B, \text{size}\_j, r_j \mid \sum C_j$
 * [MILP, three-index](doc/milp_rank_based_three_index.md) `--algorithm milp-rank-based-three-index` (exact)
+* [MILP, set-partitioning](doc/milp_set_partitioning.md) `--algorithm milp-set-partitioning` (exact; small batches or many families)
 * [Tree search](doc/tree_search.md) `--algorithm tree-search` (exact; beam search on large instances)
 * [Local search](doc/local_search.md) `--algorithm local-search` (heuristic)
 
 $P_m \mid \text{p-batch}, B, \text{size}\_j, r_j \mid \sum w_j C_j$
 * [MILP, three-index](doc/milp_rank_based_three_index.md) `--algorithm milp-rank-based-three-index` (exact)
+* [MILP, set-partitioning](doc/milp_set_partitioning.md) `--algorithm milp-set-partitioning` (exact; small batches or many families)
 * [Tree search](doc/tree_search.md) `--algorithm tree-search` (exact; beam search on large instances)
 * [Local search](doc/local_search.md) `--algorithm local-search` (heuristic)
 
@@ -174,6 +184,9 @@ $R_m \mid \text{p-batch}, B_i, \text{size}\_j, r_j \mid \sum w_j C_j$
 * [MILP, three-index](doc/milp_rank_based_three_index.md) `--algorithm milp-rank-based-three-index` (exact)
 * [Local search](doc/local_search.md) `--algorithm local-search` (heuristic)
 
+$P_m \mid \text{p-batch}, B, \text{size}\_j, r_j, \text{incompatible} \mid \sum w_j C_j$
+* [MILP, set-partitioning](doc/milp_set_partitioning.md) `--algorithm milp-set-partitioning` (exact; small batches or many families)
+
 $R_m \mid \text{p-batch}, B_i, \text{size}\_j, r_j, \text{incompatible} \mid \sum w_j C_j$
 * [Local search](doc/local_search.md) `--algorithm local-search` (heuristic)
 
@@ -181,6 +194,7 @@ $R_m \mid \text{p-batch}, B_i, \text{size}\_j, r_j, \text{incompatible} \mid \su
 
 $P_m \mid \text{p-batch}, B, \text{size}\_j, r_j \mid \sum w_j T_j$
 * [MILP, three-index](doc/milp_rank_based_three_index.md) `--algorithm milp-rank-based-three-index` (exact)
+* [MILP, set-partitioning](doc/milp_set_partitioning.md) `--algorithm milp-set-partitioning` (exact; small batches or many families)
 * [Tree search](doc/tree_search.md) `--algorithm tree-search` (exact; beam search on large instances)
 * [Local search](doc/local_search.md) `--algorithm local-search` (heuristic)
 
@@ -197,6 +211,9 @@ $P_m \mid \text{p-batch}, \text{incompatible} \mid \sum w_j T_j$
 
 $P_m \mid \text{p-batch}, \text{incompatible}, r_j \mid \sum w_j T_j$
 * [Local search](doc/local_search.md) `--algorithm local-search` (heuristic)
+
+$P_m \mid \text{p-batch}, B, \text{size}\_j, r_j, \text{incompatible} \mid \sum w_j T_j$
+* [MILP, set-partitioning](doc/milp_set_partitioning.md) `--algorithm milp-set-partitioning` (exact; small batches or many families)
 
 $R_m \mid \text{p-batch}, B_i, \text{size}\_j, r_j, \text{incompatible} \mid \sum w_j T_j$
 * [Local search](doc/local_search.md) `--algorithm local-search` (heuristic)

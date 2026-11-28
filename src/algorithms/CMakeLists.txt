@@ -27,6 +27,16 @@ target_link_libraries(BatchSchedulingSolver_milp_arc_flow PUBLIC
     MathOptSolversCMake::milp)
 add_library(BatchSchedulingSolver::milp_arc_flow ALIAS BatchSchedulingSolver_milp_arc_flow)
 
+add_library(BatchSchedulingSolver_milp_set_partitioning)
+target_sources(BatchSchedulingSolver_milp_set_partitioning PRIVATE
+    milp_set_partitioning.cpp)
+target_include_directories(BatchSchedulingSolver_milp_set_partitioning PUBLIC
+    ${PROJECT_SOURCE_DIR}/include)
+target_link_libraries(BatchSchedulingSolver_milp_set_partitioning PUBLIC
+    BatchSchedulingSolver_batchschedulingsolver
+    MathOptSolversCMake::milp)
+add_library(BatchSchedulingSolver::milp_set_partitioning ALIAS BatchSchedulingSolver_milp_set_partitioning)
+
 add_library(BatchSchedulingSolver_brute_force)
 target_sources(BatchSchedulingSolver_brute_force PRIVATE
     brute_force.cpp)
