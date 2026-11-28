@@ -1,0 +1,881 @@
+Path,Problem,Format,Dataset,Best known solution value,Best known bound
+yang2022/H2017/2001_J_100_F_3_S_1-50_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,56493,56449
+yang2022/H2017/2001_J_100_F_3_S_1-50_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,88279,88135
+yang2022/H2017/2001_J_100_F_3_S_1-50_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,52681,52514
+yang2022/H2017/2001_J_100_F_3_S_1-50_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,53211,52727
+yang2022/H2017/2001_J_100_F_3_S_1-50_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,27432,27277
+yang2022/H2017/2001_J_100_F_3_S_1-50_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,44983,44701
+yang2022/H2017/2001_J_100_F_3_S_1-50_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,79166,79123
+yang2022/H2017/2001_J_100_F_3_S_1-50_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,54302,53639
+yang2022/H2017/2001_J_100_F_3_S_1-50_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14206,14168
+yang2022/H2017/2001_J_100_F_3_S_1-50_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,59136,58912
+yang2022/H2017/2001_J_100_F_5_S_1-50_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,43336,42786
+yang2022/H2017/2001_J_100_F_5_S_1-50_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,49941,49508
+yang2022/H2017/2001_J_100_F_5_S_1-50_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,64601,64125
+yang2022/H2017/2001_J_100_F_5_S_1-50_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,58117,57870
+yang2022/H2017/2001_J_100_F_5_S_1-50_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,50611,50020
+yang2022/H2017/2001_J_100_F_5_S_1-50_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,97798,96734
+yang2022/H2017/2001_J_100_F_5_S_1-50_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,54610,53625
+yang2022/H2017/2001_J_100_F_5_S_1-50_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,62918,62869
+yang2022/H2017/2001_J_100_F_5_S_1-50_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,56269,55884
+yang2022/H2017/2001_J_100_F_5_S_1-50_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,41460,40914
+yang2022/H2017/2001_J_80_F_3_S_1-50_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,53766,53485
+yang2022/H2017/2001_J_80_F_3_S_1-50_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,29193,28831
+yang2022/H2017/2001_J_80_F_3_S_1-50_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,51395,51101
+yang2022/H2017/2001_J_80_F_3_S_1-50_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,24271,24191
+yang2022/H2017/2001_J_80_F_3_S_1-50_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,47128,46687
+yang2022/H2017/2001_J_80_F_3_S_1-50_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,39836,39340
+yang2022/H2017/2001_J_80_F_3_S_1-50_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,65294,64501
+yang2022/H2017/2001_J_80_F_3_S_1-50_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,62163,61701
+yang2022/H2017/2001_J_80_F_3_S_1-50_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,48357,47827
+yang2022/H2017/2001_J_80_F_3_S_1-50_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,47064,46761
+yang2022/H2017/2001_J_80_F_5_S_1-50_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,28153,27877
+yang2022/H2017/2001_J_80_F_5_S_1-50_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,24722,24451
+yang2022/H2017/2001_J_80_F_5_S_1-50_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,55058,54328
+yang2022/H2017/2001_J_80_F_5_S_1-50_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,70757,70419
+yang2022/H2017/2001_J_80_F_5_S_1-50_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,60275,59562
+yang2022/H2017/2001_J_80_F_5_S_1-50_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,38949,38701
+yang2022/H2017/2001_J_80_F_5_S_1-50_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,52838,51749
+yang2022/H2017/2001_J_80_F_5_S_1-50_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,24094,23936
+yang2022/H2017/2001_J_80_F_5_S_1-50_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,51585,50821
+yang2022/H2017/2001_J_80_F_5_S_1-50_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,37064,36610
+yang2022/K2008/n=100/2008_J_100_F_10_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,645226,610262
+yang2022/K2008/n=100/2008_J_100_F_10_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,629852,594570
+yang2022/K2008/n=100/2008_J_100_F_10_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,617781,568147
+yang2022/K2008/n=100/2008_J_100_F_10_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,536174,479572
+yang2022/K2008/n=100/2008_J_100_F_10_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,452460,413990
+yang2022/K2008/n=100/2008_J_100_F_10_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,533887,487796
+yang2022/K2008/n=100/2008_J_100_F_10_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,624399,577898
+yang2022/K2008/n=100/2008_J_100_F_10_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,577857,532658
+yang2022/K2008/n=100/2008_J_100_F_10_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,559555,514249
+yang2022/K2008/n=100/2008_J_100_F_10_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,588108,550840
+yang2022/K2008/n=100/2008_J_100_F_10_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,383385,366205
+yang2022/K2008/n=100/2008_J_100_F_10_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,339339,327983
+yang2022/K2008/n=100/2008_J_100_F_10_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,276896,266293
+yang2022/K2008/n=100/2008_J_100_F_10_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,313138,305844
+yang2022/K2008/n=100/2008_J_100_F_10_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,346069,333734
+yang2022/K2008/n=100/2008_J_100_F_10_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,364305,351661
+yang2022/K2008/n=100/2008_J_100_F_10_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,340379,324277
+yang2022/K2008/n=100/2008_J_100_F_10_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,350470,343556
+yang2022/K2008/n=100/2008_J_100_F_10_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,369501,353445
+yang2022/K2008/n=100/2008_J_100_F_10_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,253378,243707
+yang2022/K2008/n=100/2008_J_100_F_10_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,696296,659805
+yang2022/K2008/n=100/2008_J_100_F_10_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,708695,672102
+yang2022/K2008/n=100/2008_J_100_F_10_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,659680,629030
+yang2022/K2008/n=100/2008_J_100_F_10_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,666644,626616
+yang2022/K2008/n=100/2008_J_100_F_10_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,702699,682695
+yang2022/K2008/n=100/2008_J_100_F_10_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,643065,618124
+yang2022/K2008/n=100/2008_J_100_F_10_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,774553,741396
+yang2022/K2008/n=100/2008_J_100_F_10_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,644560,606349
+yang2022/K2008/n=100/2008_J_100_F_10_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,660589,644722
+yang2022/K2008/n=100/2008_J_100_F_10_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,718300,701581
+yang2022/K2008/n=100/2008_J_100_F_2_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,183555,176419
+yang2022/K2008/n=100/2008_J_100_F_2_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,125786,120276
+yang2022/K2008/n=100/2008_J_100_F_2_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,153758,146936
+yang2022/K2008/n=100/2008_J_100_F_2_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,142125,136614
+yang2022/K2008/n=100/2008_J_100_F_2_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,125636,123239
+yang2022/K2008/n=100/2008_J_100_F_2_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,199215,193932
+yang2022/K2008/n=100/2008_J_100_F_2_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,193026,185457
+yang2022/K2008/n=100/2008_J_100_F_2_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,221992,212828
+yang2022/K2008/n=100/2008_J_100_F_2_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,192115,187641
+yang2022/K2008/n=100/2008_J_100_F_2_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,155231,148603
+yang2022/K2008/n=100/2008_J_100_F_2_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,114866,114177
+yang2022/K2008/n=100/2008_J_100_F_2_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,105196,104643
+yang2022/K2008/n=100/2008_J_100_F_2_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,97370,96893
+yang2022/K2008/n=100/2008_J_100_F_2_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,138136,137620
+yang2022/K2008/n=100/2008_J_100_F_2_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,105014,104575
+yang2022/K2008/n=100/2008_J_100_F_2_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,121701,121088
+yang2022/K2008/n=100/2008_J_100_F_2_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,125382,124773
+yang2022/K2008/n=100/2008_J_100_F_2_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,102834,102344
+yang2022/K2008/n=100/2008_J_100_F_2_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,123249,122769
+yang2022/K2008/n=100/2008_J_100_F_2_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,123330,122749
+yang2022/K2008/n=100/2008_J_100_F_2_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,286519,276841
+yang2022/K2008/n=100/2008_J_100_F_2_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,205322,200449
+yang2022/K2008/n=100/2008_J_100_F_2_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,252135,249532
+yang2022/K2008/n=100/2008_J_100_F_2_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,225243,213630
+yang2022/K2008/n=100/2008_J_100_F_2_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,295884,291323
+yang2022/K2008/n=100/2008_J_100_F_2_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,214630,209971
+yang2022/K2008/n=100/2008_J_100_F_2_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,212841,209843
+yang2022/K2008/n=100/2008_J_100_F_2_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,272712,262770
+yang2022/K2008/n=100/2008_J_100_F_2_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,235532,233185
+yang2022/K2008/n=100/2008_J_100_F_2_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,252577,245203
+yang2022/K2008/n=100/2008_J_100_F_4_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,213211,204332
+yang2022/K2008/n=100/2008_J_100_F_4_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,299772,286987
+yang2022/K2008/n=100/2008_J_100_F_4_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,284803,268856
+yang2022/K2008/n=100/2008_J_100_F_4_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,248306,235439
+yang2022/K2008/n=100/2008_J_100_F_4_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,274662,263642
+yang2022/K2008/n=100/2008_J_100_F_4_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,241234,229455
+yang2022/K2008/n=100/2008_J_100_F_4_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,270827,252163
+yang2022/K2008/n=100/2008_J_100_F_4_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,238509,225187
+yang2022/K2008/n=100/2008_J_100_F_4_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,311549,294478
+yang2022/K2008/n=100/2008_J_100_F_4_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,278046,260363
+yang2022/K2008/n=100/2008_J_100_F_4_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,156224,154816
+yang2022/K2008/n=100/2008_J_100_F_4_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,137467,135984
+yang2022/K2008/n=100/2008_J_100_F_4_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,211234,209255
+yang2022/K2008/n=100/2008_J_100_F_4_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,157338,154563
+yang2022/K2008/n=100/2008_J_100_F_4_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,151500,149109
+yang2022/K2008/n=100/2008_J_100_F_4_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,168134,165539
+yang2022/K2008/n=100/2008_J_100_F_4_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,138709,136734
+yang2022/K2008/n=100/2008_J_100_F_4_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,150021,147217
+yang2022/K2008/n=100/2008_J_100_F_4_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,149703,147828
+yang2022/K2008/n=100/2008_J_100_F_4_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,159138,158037
+yang2022/K2008/n=100/2008_J_100_F_4_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,333032,321641
+yang2022/K2008/n=100/2008_J_100_F_4_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,358976,336249
+yang2022/K2008/n=100/2008_J_100_F_4_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,359038,344808
+yang2022/K2008/n=100/2008_J_100_F_4_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,354314,349283
+yang2022/K2008/n=100/2008_J_100_F_4_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,349966,336523
+yang2022/K2008/n=100/2008_J_100_F_4_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,344834,331142
+yang2022/K2008/n=100/2008_J_100_F_4_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,300086,289907
+yang2022/K2008/n=100/2008_J_100_F_4_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,373034,368409
+yang2022/K2008/n=100/2008_J_100_F_4_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,248838,242438
+yang2022/K2008/n=100/2008_J_100_F_4_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,382405,374620
+yang2022/K2008/n=100/2008_J_100_F_6_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,381734,345231
+yang2022/K2008/n=100/2008_J_100_F_6_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,426040,387469
+yang2022/K2008/n=100/2008_J_100_F_6_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,381095,353120
+yang2022/K2008/n=100/2008_J_100_F_6_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,359386,343077
+yang2022/K2008/n=100/2008_J_100_F_6_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,422860,388158
+yang2022/K2008/n=100/2008_J_100_F_6_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,306791,293637
+yang2022/K2008/n=100/2008_J_100_F_6_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,287855,273753
+yang2022/K2008/n=100/2008_J_100_F_6_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,304158,283628
+yang2022/K2008/n=100/2008_J_100_F_6_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,402407,374895
+yang2022/K2008/n=100/2008_J_100_F_6_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,417539,385553
+yang2022/K2008/n=100/2008_J_100_F_6_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,241244,237093
+yang2022/K2008/n=100/2008_J_100_F_6_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,221924,218515
+yang2022/K2008/n=100/2008_J_100_F_6_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,203445,199239
+yang2022/K2008/n=100/2008_J_100_F_6_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,201479,195077
+yang2022/K2008/n=100/2008_J_100_F_6_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,209251,204894
+yang2022/K2008/n=100/2008_J_100_F_6_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,214250,211520
+yang2022/K2008/n=100/2008_J_100_F_6_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,219816,215963
+yang2022/K2008/n=100/2008_J_100_F_6_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,256317,251430
+yang2022/K2008/n=100/2008_J_100_F_6_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,224991,221915
+yang2022/K2008/n=100/2008_J_100_F_6_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,213837,209972
+yang2022/K2008/n=100/2008_J_100_F_6_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,472768,462512
+yang2022/K2008/n=100/2008_J_100_F_6_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,408689,395799
+yang2022/K2008/n=100/2008_J_100_F_6_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,498346,456297
+yang2022/K2008/n=100/2008_J_100_F_6_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,497670,480352
+yang2022/K2008/n=100/2008_J_100_F_6_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,552085,531999
+yang2022/K2008/n=100/2008_J_100_F_6_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,459331,435547
+yang2022/K2008/n=100/2008_J_100_F_6_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,498993,482204
+yang2022/K2008/n=100/2008_J_100_F_6_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,444862,433961
+yang2022/K2008/n=100/2008_J_100_F_6_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,498604,483650
+yang2022/K2008/n=100/2008_J_100_F_6_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,497969,486618
+yang2022/K2008/n=20/2008_J_20_F_10_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,27421,27421
+yang2022/K2008/n=20/2008_J_20_F_10_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,32837,32837
+yang2022/K2008/n=20/2008_J_20_F_10_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,28678,28678
+yang2022/K2008/n=20/2008_J_20_F_10_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,45070,45070
+yang2022/K2008/n=20/2008_J_20_F_10_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,27001,27001
+yang2022/K2008/n=20/2008_J_20_F_10_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,18466,18466
+yang2022/K2008/n=20/2008_J_20_F_10_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,25886,25886
+yang2022/K2008/n=20/2008_J_20_F_10_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,34539,34539
+yang2022/K2008/n=20/2008_J_20_F_10_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,28441,28441
+yang2022/K2008/n=20/2008_J_20_F_10_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,40056,40056
+yang2022/K2008/n=20/2008_J_20_F_10_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,16224,16224
+yang2022/K2008/n=20/2008_J_20_F_10_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,27160,27160
+yang2022/K2008/n=20/2008_J_20_F_10_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,27513,27513
+yang2022/K2008/n=20/2008_J_20_F_10_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,20572,20572
+yang2022/K2008/n=20/2008_J_20_F_10_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,23119,23119
+yang2022/K2008/n=20/2008_J_20_F_10_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,25433,25433
+yang2022/K2008/n=20/2008_J_20_F_10_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,18388,18388
+yang2022/K2008/n=20/2008_J_20_F_10_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,32066,32066
+yang2022/K2008/n=20/2008_J_20_F_10_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,22494,22494
+yang2022/K2008/n=20/2008_J_20_F_10_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,28988,28988
+yang2022/K2008/n=20/2008_J_20_F_10_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,41161,41161
+yang2022/K2008/n=20/2008_J_20_F_10_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,37281,37281
+yang2022/K2008/n=20/2008_J_20_F_10_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,43438,43438
+yang2022/K2008/n=20/2008_J_20_F_10_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,43169,43169
+yang2022/K2008/n=20/2008_J_20_F_10_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,34329,34329
+yang2022/K2008/n=20/2008_J_20_F_10_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,43461,43461
+yang2022/K2008/n=20/2008_J_20_F_10_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,31211,31211
+yang2022/K2008/n=20/2008_J_20_F_10_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,49266,49266
+yang2022/K2008/n=20/2008_J_20_F_10_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,47007,47007
+yang2022/K2008/n=20/2008_J_20_F_10_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,38315,38315
+yang2022/K2008/n=20/2008_J_20_F_2_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,9124,9124
+yang2022/K2008/n=20/2008_J_20_F_2_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7792,7792
+yang2022/K2008/n=20/2008_J_20_F_2_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,8484,8484
+yang2022/K2008/n=20/2008_J_20_F_2_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,18367,18367
+yang2022/K2008/n=20/2008_J_20_F_2_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,11332,11332
+yang2022/K2008/n=20/2008_J_20_F_2_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12480,12480
+yang2022/K2008/n=20/2008_J_20_F_2_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7145,7145
+yang2022/K2008/n=20/2008_J_20_F_2_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,10760,10760
+yang2022/K2008/n=20/2008_J_20_F_2_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,10666,10666
+yang2022/K2008/n=20/2008_J_20_F_2_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13177,13177
+yang2022/K2008/n=20/2008_J_20_F_2_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,4987,4987
+yang2022/K2008/n=20/2008_J_20_F_2_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,6006,6006
+yang2022/K2008/n=20/2008_J_20_F_2_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,5667,5667
+yang2022/K2008/n=20/2008_J_20_F_2_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,5408,5408
+yang2022/K2008/n=20/2008_J_20_F_2_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,6382,6382
+yang2022/K2008/n=20/2008_J_20_F_2_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7678,7678
+yang2022/K2008/n=20/2008_J_20_F_2_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,5119,5119
+yang2022/K2008/n=20/2008_J_20_F_2_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,5680,5680
+yang2022/K2008/n=20/2008_J_20_F_2_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,6772,6772
+yang2022/K2008/n=20/2008_J_20_F_2_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,4909,4909
+yang2022/K2008/n=20/2008_J_20_F_2_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,16396,16396
+yang2022/K2008/n=20/2008_J_20_F_2_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,8307,8307
+yang2022/K2008/n=20/2008_J_20_F_2_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,8502,8502
+yang2022/K2008/n=20/2008_J_20_F_2_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,9513,9513
+yang2022/K2008/n=20/2008_J_20_F_2_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,10511,10511
+yang2022/K2008/n=20/2008_J_20_F_2_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,8549,8549
+yang2022/K2008/n=20/2008_J_20_F_2_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,15026,15026
+yang2022/K2008/n=20/2008_J_20_F_2_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,10752,10752
+yang2022/K2008/n=20/2008_J_20_F_2_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,10325,10325
+yang2022/K2008/n=20/2008_J_20_F_2_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,10457,10457
+yang2022/K2008/n=20/2008_J_20_F_4_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,20402,20402
+yang2022/K2008/n=20/2008_J_20_F_4_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,11484,11484
+yang2022/K2008/n=20/2008_J_20_F_4_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12447,12447
+yang2022/K2008/n=20/2008_J_20_F_4_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,15304,15304
+yang2022/K2008/n=20/2008_J_20_F_4_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,11164,11164
+yang2022/K2008/n=20/2008_J_20_F_4_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13441,13441
+yang2022/K2008/n=20/2008_J_20_F_4_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,15600,15600
+yang2022/K2008/n=20/2008_J_20_F_4_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,17459,17459
+yang2022/K2008/n=20/2008_J_20_F_4_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19447,19447
+yang2022/K2008/n=20/2008_J_20_F_4_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,16032,16032
+yang2022/K2008/n=20/2008_J_20_F_4_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12354,12354
+yang2022/K2008/n=20/2008_J_20_F_4_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7997,7997
+yang2022/K2008/n=20/2008_J_20_F_4_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,10664,10664
+yang2022/K2008/n=20/2008_J_20_F_4_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13113,13113
+yang2022/K2008/n=20/2008_J_20_F_4_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,9583,9583
+yang2022/K2008/n=20/2008_J_20_F_4_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,10647,10647
+yang2022/K2008/n=20/2008_J_20_F_4_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,8415,8415
+yang2022/K2008/n=20/2008_J_20_F_4_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,10783,10783
+yang2022/K2008/n=20/2008_J_20_F_4_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,11625,11625
+yang2022/K2008/n=20/2008_J_20_F_4_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,6932,6932
+yang2022/K2008/n=20/2008_J_20_F_4_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,18690,18690
+yang2022/K2008/n=20/2008_J_20_F_4_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,17017,17017
+yang2022/K2008/n=20/2008_J_20_F_4_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14904,14904
+yang2022/K2008/n=20/2008_J_20_F_4_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,17187,17187
+yang2022/K2008/n=20/2008_J_20_F_4_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,17342,17342
+yang2022/K2008/n=20/2008_J_20_F_4_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,21401,21401
+yang2022/K2008/n=20/2008_J_20_F_4_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19840,19840
+yang2022/K2008/n=20/2008_J_20_F_4_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19999,19999
+yang2022/K2008/n=20/2008_J_20_F_4_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,15231,15231
+yang2022/K2008/n=20/2008_J_20_F_4_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,22036,22036
+yang2022/K2008/n=20/2008_J_20_F_6_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,24941,24941
+yang2022/K2008/n=20/2008_J_20_F_6_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13398,13398
+yang2022/K2008/n=20/2008_J_20_F_6_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,27719,27719
+yang2022/K2008/n=20/2008_J_20_F_6_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,23665,23665
+yang2022/K2008/n=20/2008_J_20_F_6_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,15786,15786
+yang2022/K2008/n=20/2008_J_20_F_6_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,17160,17160
+yang2022/K2008/n=20/2008_J_20_F_6_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,18719,18719
+yang2022/K2008/n=20/2008_J_20_F_6_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,23603,23603
+yang2022/K2008/n=20/2008_J_20_F_6_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,29231,29231
+yang2022/K2008/n=20/2008_J_20_F_6_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,18482,18482
+yang2022/K2008/n=20/2008_J_20_F_6_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,11588,11588
+yang2022/K2008/n=20/2008_J_20_F_6_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,16149,16149
+yang2022/K2008/n=20/2008_J_20_F_6_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,16663,16663
+yang2022/K2008/n=20/2008_J_20_F_6_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13465,13465
+yang2022/K2008/n=20/2008_J_20_F_6_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,9864,9864
+yang2022/K2008/n=20/2008_J_20_F_6_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,16830,16830
+yang2022/K2008/n=20/2008_J_20_F_6_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,11383,11383
+yang2022/K2008/n=20/2008_J_20_F_6_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14157,14157
+yang2022/K2008/n=20/2008_J_20_F_6_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,16308,16308
+yang2022/K2008/n=20/2008_J_20_F_6_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,15367,15367
+yang2022/K2008/n=20/2008_J_20_F_6_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,31317,31317
+yang2022/K2008/n=20/2008_J_20_F_6_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,43631,43631
+yang2022/K2008/n=20/2008_J_20_F_6_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,22955,22955
+yang2022/K2008/n=20/2008_J_20_F_6_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,28969,28969
+yang2022/K2008/n=20/2008_J_20_F_6_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,17344,17344
+yang2022/K2008/n=20/2008_J_20_F_6_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,28229,28229
+yang2022/K2008/n=20/2008_J_20_F_6_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,33537,33537
+yang2022/K2008/n=20/2008_J_20_F_6_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,23686,23686
+yang2022/K2008/n=20/2008_J_20_F_6_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,34008,34008
+yang2022/K2008/n=20/2008_J_20_F_6_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,23747,23747
+yang2022/K2008/n=40/2008_J_40_F_10_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,122623,122623
+yang2022/K2008/n=40/2008_J_40_F_10_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,119645,119645
+yang2022/K2008/n=40/2008_J_40_F_10_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,115634,115634
+yang2022/K2008/n=40/2008_J_40_F_10_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,115529,115529
+yang2022/K2008/n=40/2008_J_40_F_10_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,83284,83284
+yang2022/K2008/n=40/2008_J_40_F_10_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,96794,96794
+yang2022/K2008/n=40/2008_J_40_F_10_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,124848,124848
+yang2022/K2008/n=40/2008_J_40_F_10_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,90293,90293
+yang2022/K2008/n=40/2008_J_40_F_10_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,124577,124577
+yang2022/K2008/n=40/2008_J_40_F_10_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,102112,102112
+yang2022/K2008/n=40/2008_J_40_F_10_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,50318,50318
+yang2022/K2008/n=40/2008_J_40_F_10_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,57152,57152
+yang2022/K2008/n=40/2008_J_40_F_10_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,50395,50395
+yang2022/K2008/n=40/2008_J_40_F_10_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,55606,55606
+yang2022/K2008/n=40/2008_J_40_F_10_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,72978,72978
+yang2022/K2008/n=40/2008_J_40_F_10_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,60504,60504
+yang2022/K2008/n=40/2008_J_40_F_10_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,68712,68712
+yang2022/K2008/n=40/2008_J_40_F_10_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,55426,55426
+yang2022/K2008/n=40/2008_J_40_F_10_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,68154,68154
+yang2022/K2008/n=40/2008_J_40_F_10_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,73868,73868
+yang2022/K2008/n=40/2008_J_40_F_10_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,98117,98117
+yang2022/K2008/n=40/2008_J_40_F_10_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,98269,98269
+yang2022/K2008/n=40/2008_J_40_F_10_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,124727,124727
+yang2022/K2008/n=40/2008_J_40_F_10_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,110474,110474
+yang2022/K2008/n=40/2008_J_40_F_10_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,109853,109853
+yang2022/K2008/n=40/2008_J_40_F_10_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,122901,122901
+yang2022/K2008/n=40/2008_J_40_F_10_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,126713,126713
+yang2022/K2008/n=40/2008_J_40_F_10_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,133685,133685
+yang2022/K2008/n=40/2008_J_40_F_10_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,116943,116943
+yang2022/K2008/n=40/2008_J_40_F_10_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,139194,139194
+yang2022/K2008/n=40/2008_J_40_F_2_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,41904,41904
+yang2022/K2008/n=40/2008_J_40_F_2_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,25400,25400
+yang2022/K2008/n=40/2008_J_40_F_2_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,31849,31849
+yang2022/K2008/n=40/2008_J_40_F_2_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,28224,28224
+yang2022/K2008/n=40/2008_J_40_F_2_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,36430,36430
+yang2022/K2008/n=40/2008_J_40_F_2_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,23937,23937
+yang2022/K2008/n=40/2008_J_40_F_2_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,29390,29390
+yang2022/K2008/n=40/2008_J_40_F_2_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,26720,26720
+yang2022/K2008/n=40/2008_J_40_F_2_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,26792,26792
+yang2022/K2008/n=40/2008_J_40_F_2_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,30300,30300
+yang2022/K2008/n=40/2008_J_40_F_2_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,17261,17261
+yang2022/K2008/n=40/2008_J_40_F_2_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12724,12724
+yang2022/K2008/n=40/2008_J_40_F_2_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,16725,16725
+yang2022/K2008/n=40/2008_J_40_F_2_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,15867,15867
+yang2022/K2008/n=40/2008_J_40_F_2_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13215,13215
+yang2022/K2008/n=40/2008_J_40_F_2_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,16466,16466
+yang2022/K2008/n=40/2008_J_40_F_2_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,21770,21770
+yang2022/K2008/n=40/2008_J_40_F_2_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,11424,11424
+yang2022/K2008/n=40/2008_J_40_F_2_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,21688,21688
+yang2022/K2008/n=40/2008_J_40_F_2_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,20241,20241
+yang2022/K2008/n=40/2008_J_40_F_2_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,40644,40644
+yang2022/K2008/n=40/2008_J_40_F_2_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,37874,37874
+yang2022/K2008/n=40/2008_J_40_F_2_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,39195,39195
+yang2022/K2008/n=40/2008_J_40_F_2_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,37958,37958
+yang2022/K2008/n=40/2008_J_40_F_2_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,40764,40764
+yang2022/K2008/n=40/2008_J_40_F_2_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,35106,35106
+yang2022/K2008/n=40/2008_J_40_F_2_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,41475,41475
+yang2022/K2008/n=40/2008_J_40_F_2_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,30710,30710
+yang2022/K2008/n=40/2008_J_40_F_2_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,34327,34327
+yang2022/K2008/n=40/2008_J_40_F_2_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,50458,50458
+yang2022/K2008/n=40/2008_J_40_F_4_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,40753,40753
+yang2022/K2008/n=40/2008_J_40_F_4_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,30838,30838
+yang2022/K2008/n=40/2008_J_40_F_4_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,38760,38760
+yang2022/K2008/n=40/2008_J_40_F_4_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,51384,51384
+yang2022/K2008/n=40/2008_J_40_F_4_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,53432,53432
+yang2022/K2008/n=40/2008_J_40_F_4_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,49968,49968
+yang2022/K2008/n=40/2008_J_40_F_4_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,49443,49443
+yang2022/K2008/n=40/2008_J_40_F_4_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,50635,50635
+yang2022/K2008/n=40/2008_J_40_F_4_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,50821,50821
+yang2022/K2008/n=40/2008_J_40_F_4_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,37332,37332
+yang2022/K2008/n=40/2008_J_40_F_4_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,23702,23702
+yang2022/K2008/n=40/2008_J_40_F_4_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,31401,31401
+yang2022/K2008/n=40/2008_J_40_F_4_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,28352,28352
+yang2022/K2008/n=40/2008_J_40_F_4_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,29016,29016
+yang2022/K2008/n=40/2008_J_40_F_4_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,25389,25389
+yang2022/K2008/n=40/2008_J_40_F_4_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,35002,35002
+yang2022/K2008/n=40/2008_J_40_F_4_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,30017,30017
+yang2022/K2008/n=40/2008_J_40_F_4_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,27289,27289
+yang2022/K2008/n=40/2008_J_40_F_4_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,28465,28465
+yang2022/K2008/n=40/2008_J_40_F_4_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,23409,23409
+yang2022/K2008/n=40/2008_J_40_F_4_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,67082,67082
+yang2022/K2008/n=40/2008_J_40_F_4_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,53412,53412
+yang2022/K2008/n=40/2008_J_40_F_4_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,52711,52711
+yang2022/K2008/n=40/2008_J_40_F_4_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,51570,51570
+yang2022/K2008/n=40/2008_J_40_F_4_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,54421,54421
+yang2022/K2008/n=40/2008_J_40_F_4_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,79486,79486
+yang2022/K2008/n=40/2008_J_40_F_4_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,59909,59909
+yang2022/K2008/n=40/2008_J_40_F_4_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,59953,59953
+yang2022/K2008/n=40/2008_J_40_F_4_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,43869,43869
+yang2022/K2008/n=40/2008_J_40_F_4_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,50483,50483
+yang2022/K2008/n=40/2008_J_40_F_6_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,75208,75208
+yang2022/K2008/n=40/2008_J_40_F_6_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,66007,66007
+yang2022/K2008/n=40/2008_J_40_F_6_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,81824,81824
+yang2022/K2008/n=40/2008_J_40_F_6_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,76817,76817
+yang2022/K2008/n=40/2008_J_40_F_6_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,67381,67381
+yang2022/K2008/n=40/2008_J_40_F_6_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,60850,60850
+yang2022/K2008/n=40/2008_J_40_F_6_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,63303,63303
+yang2022/K2008/n=40/2008_J_40_F_6_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,84665,84665
+yang2022/K2008/n=40/2008_J_40_F_6_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,60295,60295
+yang2022/K2008/n=40/2008_J_40_F_6_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,64206,64206
+yang2022/K2008/n=40/2008_J_40_F_6_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,48546,48546
+yang2022/K2008/n=40/2008_J_40_F_6_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,39843,39843
+yang2022/K2008/n=40/2008_J_40_F_6_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,47648,47648
+yang2022/K2008/n=40/2008_J_40_F_6_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,45675,45675
+yang2022/K2008/n=40/2008_J_40_F_6_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,44677,44677
+yang2022/K2008/n=40/2008_J_40_F_6_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,40006,40006
+yang2022/K2008/n=40/2008_J_40_F_6_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,48364,48364
+yang2022/K2008/n=40/2008_J_40_F_6_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,38087,38087
+yang2022/K2008/n=40/2008_J_40_F_6_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,43839,43839
+yang2022/K2008/n=40/2008_J_40_F_6_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,40823,40823
+yang2022/K2008/n=40/2008_J_40_F_6_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,79064,79064
+yang2022/K2008/n=40/2008_J_40_F_6_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,90494,90494
+yang2022/K2008/n=40/2008_J_40_F_6_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,111595,111595
+yang2022/K2008/n=40/2008_J_40_F_6_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,77026,77026
+yang2022/K2008/n=40/2008_J_40_F_6_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,74685,74685
+yang2022/K2008/n=40/2008_J_40_F_6_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,84252,84252
+yang2022/K2008/n=40/2008_J_40_F_6_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,76166,76166
+yang2022/K2008/n=40/2008_J_40_F_6_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,91869,91869
+yang2022/K2008/n=40/2008_J_40_F_6_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,83010,83010
+yang2022/K2008/n=40/2008_J_40_F_6_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,101977,101977
+yang2022/K2008/n=60/2008_J_60_F_10_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,202455,
+yang2022/K2008/n=60/2008_J_60_F_10_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,242615,
+yang2022/K2008/n=60/2008_J_60_F_10_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,243099,
+yang2022/K2008/n=60/2008_J_60_F_10_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,235320,
+yang2022/K2008/n=60/2008_J_60_F_10_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,167463,
+yang2022/K2008/n=60/2008_J_60_F_10_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,227119,
+yang2022/K2008/n=60/2008_J_60_F_10_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,198866,
+yang2022/K2008/n=60/2008_J_60_F_10_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,215044,
+yang2022/K2008/n=60/2008_J_60_F_10_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,211453,
+yang2022/K2008/n=60/2008_J_60_F_10_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,202461,
+yang2022/K2008/n=60/2008_J_60_F_10_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,128490,
+yang2022/K2008/n=60/2008_J_60_F_10_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,149164,
+yang2022/K2008/n=60/2008_J_60_F_10_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,125552,
+yang2022/K2008/n=60/2008_J_60_F_10_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,127830,
+yang2022/K2008/n=60/2008_J_60_F_10_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,119359,
+yang2022/K2008/n=60/2008_J_60_F_10_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,148362,
+yang2022/K2008/n=60/2008_J_60_F_10_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,128090,
+yang2022/K2008/n=60/2008_J_60_F_10_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,137009,
+yang2022/K2008/n=60/2008_J_60_F_10_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,114635,
+yang2022/K2008/n=60/2008_J_60_F_10_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,130540,
+yang2022/K2008/n=60/2008_J_60_F_10_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,235419,
+yang2022/K2008/n=60/2008_J_60_F_10_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,268356,
+yang2022/K2008/n=60/2008_J_60_F_10_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,234837,
+yang2022/K2008/n=60/2008_J_60_F_10_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,244405,
+yang2022/K2008/n=60/2008_J_60_F_10_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,219847,
+yang2022/K2008/n=60/2008_J_60_F_10_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,281838,
+yang2022/K2008/n=60/2008_J_60_F_10_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,288663,
+yang2022/K2008/n=60/2008_J_60_F_10_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,277308,
+yang2022/K2008/n=60/2008_J_60_F_10_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,222483,
+yang2022/K2008/n=60/2008_J_60_F_10_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,290618,
+yang2022/K2008/n=60/2008_J_60_F_2_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,84142,
+yang2022/K2008/n=60/2008_J_60_F_2_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,50516,
+yang2022/K2008/n=60/2008_J_60_F_2_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,54660,
+yang2022/K2008/n=60/2008_J_60_F_2_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,83042,
+yang2022/K2008/n=60/2008_J_60_F_2_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,65232,
+yang2022/K2008/n=60/2008_J_60_F_2_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,65358,
+yang2022/K2008/n=60/2008_J_60_F_2_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,56010,
+yang2022/K2008/n=60/2008_J_60_F_2_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,58009,
+yang2022/K2008/n=60/2008_J_60_F_2_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,78428,
+yang2022/K2008/n=60/2008_J_60_F_2_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,81029,
+yang2022/K2008/n=60/2008_J_60_F_2_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,43661,
+yang2022/K2008/n=60/2008_J_60_F_2_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,37220,
+yang2022/K2008/n=60/2008_J_60_F_2_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,34578,
+yang2022/K2008/n=60/2008_J_60_F_2_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,38933,
+yang2022/K2008/n=60/2008_J_60_F_2_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,35470,
+yang2022/K2008/n=60/2008_J_60_F_2_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,41633,
+yang2022/K2008/n=60/2008_J_60_F_2_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,43084,
+yang2022/K2008/n=60/2008_J_60_F_2_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,40556,
+yang2022/K2008/n=60/2008_J_60_F_2_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,47840,
+yang2022/K2008/n=60/2008_J_60_F_2_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,39440,
+yang2022/K2008/n=60/2008_J_60_F_2_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,93435,
+yang2022/K2008/n=60/2008_J_60_F_2_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,82242,
+yang2022/K2008/n=60/2008_J_60_F_2_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,86355,
+yang2022/K2008/n=60/2008_J_60_F_2_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,70597,
+yang2022/K2008/n=60/2008_J_60_F_2_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,86276,
+yang2022/K2008/n=60/2008_J_60_F_2_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,83275,
+yang2022/K2008/n=60/2008_J_60_F_2_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,78297,
+yang2022/K2008/n=60/2008_J_60_F_2_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,81919,
+yang2022/K2008/n=60/2008_J_60_F_2_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,75670,
+yang2022/K2008/n=60/2008_J_60_F_2_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,80438,
+yang2022/K2008/n=60/2008_J_60_F_4_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,88665,
+yang2022/K2008/n=60/2008_J_60_F_4_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,86930,
+yang2022/K2008/n=60/2008_J_60_F_4_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,116150,
+yang2022/K2008/n=60/2008_J_60_F_4_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,100268,
+yang2022/K2008/n=60/2008_J_60_F_4_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,91983,
+yang2022/K2008/n=60/2008_J_60_F_4_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,86072,
+yang2022/K2008/n=60/2008_J_60_F_4_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,85809,
+yang2022/K2008/n=60/2008_J_60_F_4_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,103669,
+yang2022/K2008/n=60/2008_J_60_F_4_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,100717,
+yang2022/K2008/n=60/2008_J_60_F_4_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,126443,
+yang2022/K2008/n=60/2008_J_60_F_4_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,49454,
+yang2022/K2008/n=60/2008_J_60_F_4_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,69116,
+yang2022/K2008/n=60/2008_J_60_F_4_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,62287,
+yang2022/K2008/n=60/2008_J_60_F_4_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,78580,
+yang2022/K2008/n=60/2008_J_60_F_4_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,58893,
+yang2022/K2008/n=60/2008_J_60_F_4_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,62357,
+yang2022/K2008/n=60/2008_J_60_F_4_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,65590,
+yang2022/K2008/n=60/2008_J_60_F_4_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,67365,
+yang2022/K2008/n=60/2008_J_60_F_4_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,53750,
+yang2022/K2008/n=60/2008_J_60_F_4_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,73402,
+yang2022/K2008/n=60/2008_J_60_F_4_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,135022,
+yang2022/K2008/n=60/2008_J_60_F_4_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,131666,
+yang2022/K2008/n=60/2008_J_60_F_4_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,156044,
+yang2022/K2008/n=60/2008_J_60_F_4_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,129601,
+yang2022/K2008/n=60/2008_J_60_F_4_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,108759,
+yang2022/K2008/n=60/2008_J_60_F_4_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,119667,
+yang2022/K2008/n=60/2008_J_60_F_4_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,124216,
+yang2022/K2008/n=60/2008_J_60_F_4_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,110516,
+yang2022/K2008/n=60/2008_J_60_F_4_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,120825,
+yang2022/K2008/n=60/2008_J_60_F_4_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,122712,
+yang2022/K2008/n=60/2008_J_60_F_6_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,118817,
+yang2022/K2008/n=60/2008_J_60_F_6_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,141153,
+yang2022/K2008/n=60/2008_J_60_F_6_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,120739,
+yang2022/K2008/n=60/2008_J_60_F_6_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,105947,
+yang2022/K2008/n=60/2008_J_60_F_6_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,134430,
+yang2022/K2008/n=60/2008_J_60_F_6_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,109481,
+yang2022/K2008/n=60/2008_J_60_F_6_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,119904,
+yang2022/K2008/n=60/2008_J_60_F_6_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,116105,
+yang2022/K2008/n=60/2008_J_60_F_6_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,164201,
+yang2022/K2008/n=60/2008_J_60_F_6_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,169459,
+yang2022/K2008/n=60/2008_J_60_F_6_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,87984,
+yang2022/K2008/n=60/2008_J_60_F_6_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,96337,
+yang2022/K2008/n=60/2008_J_60_F_6_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,78478,
+yang2022/K2008/n=60/2008_J_60_F_6_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,76599,
+yang2022/K2008/n=60/2008_J_60_F_6_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,74346,
+yang2022/K2008/n=60/2008_J_60_F_6_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,76565,
+yang2022/K2008/n=60/2008_J_60_F_6_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,82743,
+yang2022/K2008/n=60/2008_J_60_F_6_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,69255,
+yang2022/K2008/n=60/2008_J_60_F_6_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,88357,
+yang2022/K2008/n=60/2008_J_60_F_6_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,80503,
+yang2022/K2008/n=60/2008_J_60_F_6_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,201466,
+yang2022/K2008/n=60/2008_J_60_F_6_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,171127,
+yang2022/K2008/n=60/2008_J_60_F_6_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,154580,
+yang2022/K2008/n=60/2008_J_60_F_6_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,166668,
+yang2022/K2008/n=60/2008_J_60_F_6_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,203636,
+yang2022/K2008/n=60/2008_J_60_F_6_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,165927,
+yang2022/K2008/n=60/2008_J_60_F_6_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,191578,
+yang2022/K2008/n=60/2008_J_60_F_6_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,166847,
+yang2022/K2008/n=60/2008_J_60_F_6_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,189362,
+yang2022/K2008/n=60/2008_J_60_F_6_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,155760,
+yang2022/K2008/n=80/2008_J_80_F_10_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,368845,335558
+yang2022/K2008/n=80/2008_J_80_F_10_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,325624,302862
+yang2022/K2008/n=80/2008_J_80_F_10_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,311335,288871
+yang2022/K2008/n=80/2008_J_80_F_10_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,435226,400840
+yang2022/K2008/n=80/2008_J_80_F_10_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,366542,348833
+yang2022/K2008/n=80/2008_J_80_F_10_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,398829,350893
+yang2022/K2008/n=80/2008_J_80_F_10_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,291160,274032
+yang2022/K2008/n=80/2008_J_80_F_10_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,343524,315673
+yang2022/K2008/n=80/2008_J_80_F_10_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,311839,276193
+yang2022/K2008/n=80/2008_J_80_F_10_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,410860,371801
+yang2022/K2008/n=80/2008_J_80_F_10_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,209828,207266
+yang2022/K2008/n=80/2008_J_80_F_10_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,234625,228059
+yang2022/K2008/n=80/2008_J_80_F_10_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,200995,187082
+yang2022/K2008/n=80/2008_J_80_F_10_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,217748,212325
+yang2022/K2008/n=80/2008_J_80_F_10_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,226567,211144
+yang2022/K2008/n=80/2008_J_80_F_10_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,256446,244393
+yang2022/K2008/n=80/2008_J_80_F_10_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,177568,169132
+yang2022/K2008/n=80/2008_J_80_F_10_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,179987,174917
+yang2022/K2008/n=80/2008_J_80_F_10_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,217019,206493
+yang2022/K2008/n=80/2008_J_80_F_10_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,237245,227369
+yang2022/K2008/n=80/2008_J_80_F_10_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,387820,383973
+yang2022/K2008/n=80/2008_J_80_F_10_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,406202,388126
+yang2022/K2008/n=80/2008_J_80_F_10_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,430381,412413
+yang2022/K2008/n=80/2008_J_80_F_10_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,485803,478349
+yang2022/K2008/n=80/2008_J_80_F_10_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,399467,384435
+yang2022/K2008/n=80/2008_J_80_F_10_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,454742,435541
+yang2022/K2008/n=80/2008_J_80_F_10_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,493385,478625
+yang2022/K2008/n=80/2008_J_80_F_10_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,518823,502986
+yang2022/K2008/n=80/2008_J_80_F_10_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,417959,409682
+yang2022/K2008/n=80/2008_J_80_F_10_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,525749,512663
+yang2022/K2008/n=80/2008_J_80_F_2_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,106632,102650
+yang2022/K2008/n=80/2008_J_80_F_2_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,121064,117262
+yang2022/K2008/n=80/2008_J_80_F_2_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,162841,154022
+yang2022/K2008/n=80/2008_J_80_F_2_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,113515,110204
+yang2022/K2008/n=80/2008_J_80_F_2_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,117897,110957
+yang2022/K2008/n=80/2008_J_80_F_2_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,134394,130185
+yang2022/K2008/n=80/2008_J_80_F_2_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,106442,103819
+yang2022/K2008/n=80/2008_J_80_F_2_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,98548,93820
+yang2022/K2008/n=80/2008_J_80_F_2_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,131759,126099
+yang2022/K2008/n=80/2008_J_80_F_2_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,111067,104802
+yang2022/K2008/n=80/2008_J_80_F_2_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,79198,78891
+yang2022/K2008/n=80/2008_J_80_F_2_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,68859,68459
+yang2022/K2008/n=80/2008_J_80_F_2_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,65289,64892
+yang2022/K2008/n=80/2008_J_80_F_2_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,83306,82896
+yang2022/K2008/n=80/2008_J_80_F_2_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,74225,73713
+yang2022/K2008/n=80/2008_J_80_F_2_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,65985,65532
+yang2022/K2008/n=80/2008_J_80_F_2_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,77101,76572
+yang2022/K2008/n=80/2008_J_80_F_2_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,72609,72324
+yang2022/K2008/n=80/2008_J_80_F_2_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,65453,65175
+yang2022/K2008/n=80/2008_J_80_F_2_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,85690,84962
+yang2022/K2008/n=80/2008_J_80_F_2_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,105500,102982
+yang2022/K2008/n=80/2008_J_80_F_2_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,137366,133917
+yang2022/K2008/n=80/2008_J_80_F_2_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,182044,178542
+yang2022/K2008/n=80/2008_J_80_F_2_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,185487,181811
+yang2022/K2008/n=80/2008_J_80_F_2_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,142404,138969
+yang2022/K2008/n=80/2008_J_80_F_2_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,192643,183528
+yang2022/K2008/n=80/2008_J_80_F_2_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,125754,124190
+yang2022/K2008/n=80/2008_J_80_F_2_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,213045,210617
+yang2022/K2008/n=80/2008_J_80_F_2_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,128615,125040
+yang2022/K2008/n=80/2008_J_80_F_2_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,117276,113320
+yang2022/K2008/n=80/2008_J_80_F_4_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,219785,203471
+yang2022/K2008/n=80/2008_J_80_F_4_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,140287,132191
+yang2022/K2008/n=80/2008_J_80_F_4_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,185637,174306
+yang2022/K2008/n=80/2008_J_80_F_4_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,188478,175295
+yang2022/K2008/n=80/2008_J_80_F_4_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,178924,171953
+yang2022/K2008/n=80/2008_J_80_F_4_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,165994,156756
+yang2022/K2008/n=80/2008_J_80_F_4_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,139017,131657
+yang2022/K2008/n=80/2008_J_80_F_4_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,163775,152738
+yang2022/K2008/n=80/2008_J_80_F_4_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,149038,141546
+yang2022/K2008/n=80/2008_J_80_F_4_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,179725,167898
+yang2022/K2008/n=80/2008_J_80_F_4_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,75024,73935
+yang2022/K2008/n=80/2008_J_80_F_4_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,99460,97813
+yang2022/K2008/n=80/2008_J_80_F_4_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,91504,90763
+yang2022/K2008/n=80/2008_J_80_F_4_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,100440,98783
+yang2022/K2008/n=80/2008_J_80_F_4_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,99970,98972
+yang2022/K2008/n=80/2008_J_80_F_4_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,110726,109185
+yang2022/K2008/n=80/2008_J_80_F_4_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,97187,95943
+yang2022/K2008/n=80/2008_J_80_F_4_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,114327,112571
+yang2022/K2008/n=80/2008_J_80_F_4_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,133085,131209
+yang2022/K2008/n=80/2008_J_80_F_4_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,108642,106127
+yang2022/K2008/n=80/2008_J_80_F_4_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,259166,241795
+yang2022/K2008/n=80/2008_J_80_F_4_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,204598,197207
+yang2022/K2008/n=80/2008_J_80_F_4_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,202241,196954
+yang2022/K2008/n=80/2008_J_80_F_4_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,193249,181691
+yang2022/K2008/n=80/2008_J_80_F_4_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,203298,198823
+yang2022/K2008/n=80/2008_J_80_F_4_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,219457,213457
+yang2022/K2008/n=80/2008_J_80_F_4_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,205994,201717
+yang2022/K2008/n=80/2008_J_80_F_4_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,217424,210080
+yang2022/K2008/n=80/2008_J_80_F_4_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,205192,202714
+yang2022/K2008/n=80/2008_J_80_F_4_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,214073,202565
+yang2022/K2008/n=80/2008_J_80_F_6_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,227040,209580
+yang2022/K2008/n=80/2008_J_80_F_6_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,231712,220186
+yang2022/K2008/n=80/2008_J_80_F_6_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,221975,204724
+yang2022/K2008/n=80/2008_J_80_F_6_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,255745,232874
+yang2022/K2008/n=80/2008_J_80_F_6_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,274983,257538
+yang2022/K2008/n=80/2008_J_80_F_6_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,258208,241040
+yang2022/K2008/n=80/2008_J_80_F_6_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,218421,200952
+yang2022/K2008/n=80/2008_J_80_F_6_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,208820,198420
+yang2022/K2008/n=80/2008_J_80_F_6_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,220960,209598
+yang2022/K2008/n=80/2008_J_80_F_6_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,273109,240262
+yang2022/K2008/n=80/2008_J_80_F_6_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,147063,145632
+yang2022/K2008/n=80/2008_J_80_F_6_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,132891,129083
+yang2022/K2008/n=80/2008_J_80_F_6_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,159304,153977
+yang2022/K2008/n=80/2008_J_80_F_6_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,142683,139969
+yang2022/K2008/n=80/2008_J_80_F_6_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,161557,158721
+yang2022/K2008/n=80/2008_J_80_F_6_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,117789,113908
+yang2022/K2008/n=80/2008_J_80_F_6_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,143410,137215
+yang2022/K2008/n=80/2008_J_80_F_6_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,136873,132897
+yang2022/K2008/n=80/2008_J_80_F_6_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,146027,143078
+yang2022/K2008/n=80/2008_J_80_F_6_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,123000,119825
+yang2022/K2008/n=80/2008_J_80_F_6_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,277158,268531
+yang2022/K2008/n=80/2008_J_80_F_6_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,309128,295758
+yang2022/K2008/n=80/2008_J_80_F_6_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,338031,320188
+yang2022/K2008/n=80/2008_J_80_F_6_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,304312,279990
+yang2022/K2008/n=80/2008_J_80_F_6_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,303648,298742
+yang2022/K2008/n=80/2008_J_80_F_6_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,318674,302406
+yang2022/K2008/n=80/2008_J_80_F_6_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,352120,335234
+yang2022/K2008/n=80/2008_J_80_F_6_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,300920,289970
+yang2022/K2008/n=80/2008_J_80_F_6_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,271701,263855
+yang2022/K2008/n=80/2008_J_80_F_6_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,318887,300490
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14429,14359
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14829,14676
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14803,14681
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13097,12985
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14359,14148
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14318,14118
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12662,12317
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14543,14145
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,11679,11486
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14067,13925
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,8895,8793
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,8320,8241
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,8686,8526
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,9791,9701
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,10586,10385
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,8237,8055
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,8108,7984
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,9030,8862
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,9661,9452
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,8398,8269
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,18164,17969
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,20794,20408
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,20817,20763
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,17343,17189
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,21554,21515
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,20404,20283
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,16829,16631
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,21064,20876
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19711,19646
+yang2022/K2008u/Unit - 120/2008_J_120_F_10_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,16901,16877
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,16258,16235
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13887,13867
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13781,13754
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13593,13559
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,11696,11675
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12280,12256
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12763,12724
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12791,12759
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14915,14879
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14480,14431
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7300,7285
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7728,7712
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,8029,8006
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,8471,8454
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,9088,9079
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7233,7218
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7690,7677
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7850,7826
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7828,7808
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7828,7811
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,17985,17983
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,16678,16674
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19950,19950
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,16530,16506
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,18300,18296
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19055,19053
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,17824,17804
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,17712,17698
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,17096,17095
+yang2022/K2008u/Unit - 120/2008_J_120_F_2_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19519,19482
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13673,13667
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13353,13255
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12995,12948
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12843,12692
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,11799,11755
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12443,12384
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14937,14801
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13345,13330
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14750,14639
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12602,12497
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,8566,8517
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7042,7003
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7540,7490
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7992,7954
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,8860,8799
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7505,7476
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7242,7215
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7342,7303
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7719,7669
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7335,7278
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19925,19902
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19266,19219
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19333,19244
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,20104,20018
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,21169,21142
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14551,14503
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,21362,21348
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,18117,18098
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,20125,20061
+yang2022/K2008u/Unit - 120/2008_J_120_F_4_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19455,19413
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12657,12499
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12683,12583
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13774,13696
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,15057,15018
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,15264,15122
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13387,13187
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13778,13698
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14038,13962
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14311,14107
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13126,12932
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7841,7752
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,6656,6562
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,8473,8409
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,8218,8131
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,9777,9724
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,8601,8478
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7239,7175
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,8977,8881
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,7944,7859
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,9304,9266
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19461,19372
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,17930,17921
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19026,18903
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19405,19256
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,17922,17895
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,17693,17547
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19294,19256
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19204,19094
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,20595,20516
+yang2022/K2008u/Unit - 120/2008_J_120_F_6_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,21057,20897
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,21095,20922
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,25280,24989
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,21783,21395
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,21652,21434
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,22428,22187
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,20900,20879
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,23957,23864
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,22316,22126
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,20000,19649
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,18919,18676
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12394,12247
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13327,13206
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12779,12649
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,11384,11214
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13636,13555
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14773,14464
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14237,14010
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12710,12544
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,11157,11042
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12372,12231
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,27553,27428
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,30204,30086
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,29460,29305
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,29260,29066
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,30843,30472
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,31264,31076
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,29075,28981
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,29519,29400
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,28018,27785
+yang2022/K2008u/Unit - 150/2008_J_150_F_10_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,30103,30033
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,23177,23169
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19566,19549
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,21614,21578
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,21254,21214
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19917,19880
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,18000,17970
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,21388,21347
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,20324,20301
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,21980,21947
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19535,19494
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12165,12151
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12210,12190
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,11601,11581
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13953,13934
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13887,13865
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13333,13308
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13196,13174
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12519,12501
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13000,12983
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13022,13003
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,28299,28276
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,27509,27465
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,27498,27494
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,32596,32574
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,32068,32056
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,29530,29521
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,29182,29157
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,31924,31892
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,26315,26295
+yang2022/K2008u/Unit - 150/2008_J_150_F_2_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,28029,28023
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,24254,24210
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,22529,22448
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19880,19831
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,21091,20997
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,23090,22987
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,19677,19621
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,17519,17458
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,23171,23082
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,18239,18188
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,20661,20607
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,11573,11509
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13404,13353
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12377,12313
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,11974,11925
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12120,12063
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14534,14455
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,11992,11934
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13571,13477
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12803,12750
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12297,12253
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,29472,29425
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,32959,32958
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,26571,26508
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,28954,28884
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,26566,26551
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,28043,28031
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,26195,26192
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,26765,26755
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,30321,30316
+yang2022/K2008u/Unit - 150/2008_J_150_F_4_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,27869,27805
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_1-10_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,21227,21038
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_1-10_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,18863,18711
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_1-10_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,20631,20423
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_1-10_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,20866,20689
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_1-10_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,22927,22876
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_1-10_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,21254,21039
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_1-10_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,20890,20708
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_1-10_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,24560,24450
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_1-10_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,22485,22348
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_1-10_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,23222,22989
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_2-4_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13091,12944
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_2-4_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12057,11927
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_2-4_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13443,13319
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_2-4_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13020,12919
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_2-4_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13858,13703
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_2-4_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14176,14072
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_2-4_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,14490,14344
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_2-4_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,12834,12745
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_2-4_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,11706,11644
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_2-4_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,13354,13270
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_4-8_0.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,27357,27301
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_4-8_1.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,31938,31762
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_4-8_2.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,30733,30616
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_4-8_3.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,29746,29701
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_4-8_4.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,29242,29199
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_4-8_5.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,33743,33637
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_4-8_6.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,27472,27383
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_4-8_7.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,30710,30661
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_4-8_8.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,27454,27405
+yang2022/K2008u/Unit - 150/2008_J_150_F_6_S_4-8_9.txt,batchschedulingtotalweightedcompletiontime,yang2022,yang2022,25947,25876
