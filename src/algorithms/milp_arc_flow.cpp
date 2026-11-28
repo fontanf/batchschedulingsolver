@@ -667,11 +667,6 @@ Output batchschedulingsolver::milp_arc_flow(
 #ifdef HIGHS_FOUND
         Highs highs;
         mathoptsolverscmake::reduce_printout(highs);
-        // The objective values are integers, so an absolute gap below 1
-        // proves optimality, while the default relative gap of HiGHS
-        // (1e-4) may not be reached.
-        highs.setOptionValue("mip_rel_gap", 0.0);
-        highs.setOptionValue("mip_abs_gap", 1.0 - 1e-6);
         mathoptsolverscmake::set_time_limit(
                 highs, parameters.timer.remaining_time());
         mathoptsolverscmake::set_log_file(highs, "highs.log");
@@ -714,6 +709,14 @@ Output batchschedulingsolver::milp_arc_flow(
 
                     if (parameters.timer.needs_to_end())
                         highs_input->user_interrupt = 1;
+                    // The objective values are integers, so the solution is optimal
+                    // once the bound, rounded up, reaches its value. HiGHS may not
+                    // reach its own relative gap (1e-4) on some instances.
+                    if (highs_output->mip_primal_bound != kHighsInf
+                            && std::ceil(highs_output->mip_dual_bound - 1e-5)
+                            >= highs_output->mip_primal_bound - 1e-5) {
+                        highs_input->user_interrupt = 1;
+                    }
                 },
                 nullptr);
         HighsStatus highs_status;
