@@ -79,3 +79,15 @@ target_link_libraries(BatchSchedulingSolver_column_generation_test
 gtest_discover_tests(BatchSchedulingSolver_column_generation_test
     WORKING_DIRECTORY ${PROJECT_SOURCE_DIR}
     PROPERTIES TIMEOUT 3600)
+
+add_executable(BatchSchedulingSolver_milp_set_partitioning_test)
+target_sources(BatchSchedulingSolver_milp_set_partitioning_test PRIVATE
+    milp_set_partitioning_test.txt
+    milp_set_partitioning_test.cpp)
+target_link_libraries(BatchSchedulingSolver_milp_set_partitioning_test
+    BatchSchedulingSolver_tests
+    BatchSchedulingSolver_milp_set_partitioning
+    GTest::gtest_main)
+gtest_discover_tests(BatchSchedulingSolver_milp_set_partitioning_test
+    WORKING_DIRECTORY ${PROJECT_SOURCE_DIR}
+    PROPERTIES TIMEOUT 3600)

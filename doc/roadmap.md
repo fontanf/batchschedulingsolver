@@ -115,10 +115,13 @@ $P_m$, $R_m \mid \text{p-batch}, B_i, \text{size}\_j, r_j \mid \sum w_j T_j$
 
 ## Incompatible job families
 
-The instances have families (`family_id`), but only the brute force, the local search and the column generation support incompatible families (a batch can only contain jobs of the same family).
+The instances have families (`family_id`), but only the brute force, the local search, the column generation and the set-partitioning MILP support incompatible families (a batch can only contain jobs of the same family).
 
-* **Suggested**: F. Yang, M. Davari, W. Wei, B. Hermans and R. Leus (2022). Scheduling a single parallel-batching machine with non-identical job sizes and incompatible job families. *European Journal of Operational Research*. [doi:10.1016/j.ejor.2022.03.027](https://doi.org/10.1016/j.ejor.2022.03.027)
+* **Done**: F. Yang, M. Davari, W. Wei, B. Hermans and R. Leus (2022). Scheduling a single parallel-batching machine with non-identical job sizes and incompatible job families. *European Journal of Operational Research*. [doi:10.1016/j.ejor.2022.03.027](https://doi.org/10.1016/j.ejor.2022.03.027)
   * $1 \mid \text{p-batch}, B, \text{size}\_j, \text{incompatible} \mid \sum w_j C_j$: assignment-based, time-indexed and set-partitioning formulations, branch-and-price and a column-generation-based heuristic.
+  * Done: the set-partitioning formulation, with all the columns enumerated, `--algorithm milp-set-partitioning`, generalized to identical parallel machines, release dates, the total tardiness and families with different processing times. See [`milp_set_partitioning.md`](milp_set_partitioning.md).
+  * Done: the instances of the paper and the results of the authors, `--format yang2022`, see [`benchmarks.md`](benchmarks.md#yang2022).
+  * Missing: the branch-and-price, the time-indexed formulation and the heuristics; the benchmark of `column-generation` and `milp-set-partitioning` on the instances of the paper.
 * **Done**: J. M. F. Medeiros, A. Subramanian and E. Queiroga (2024). Population-based iterated local search for batch scheduling on parallel machines with incompatible job families, release dates, and tardiness penalties. *Optimization Letters*. [doi:10.1007/s11590-024-02116-x](https://doi.org/10.1007/s11590-024-02116-x)
   * $P_m \mid \text{p-batch}, \text{incompatible}, r_j \mid \sum w_j T_j$: population-based ILS, close to the one of shopschedulingsolver.
   * Done: `--algorithm local-search`, see above.

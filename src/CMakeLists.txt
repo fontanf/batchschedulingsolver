@@ -28,6 +28,7 @@ if(BATCHSCHEDULINGSOLVER_BUILD_MAIN)
         BatchSchedulingSolver_tree_search
         BatchSchedulingSolver_local_search
         BatchSchedulingSolver_column_generation
+        BatchSchedulingSolver_milp_set_partitioning
         Boost::program_options
         Boost::filesystem)
     set_target_properties(BatchSchedulingSolver_main PROPERTIES OUTPUT_NAME "batchschedulingsolver")

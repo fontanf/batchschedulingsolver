@@ -3,6 +3,7 @@
 #include "batchschedulingsolver/algorithms/greedy_longest_processing_time.hpp"
 #include "batchschedulingsolver/algorithms/milp_rank_based.hpp"
 #include "batchschedulingsolver/algorithms/milp_arc_flow.hpp"
+#include "batchschedulingsolver/algorithms/milp_set_partitioning.hpp"
 #include "batchschedulingsolver/algorithms/brute_force.hpp"
 #include "batchschedulingsolver/algorithms/tree_search.hpp"
 #include "batchschedulingsolver/algorithms/local_search.hpp"
@@ -117,6 +118,15 @@ Output run(
             parameters.solver = vm["solver"].as<mathoptsolverscmake::SolverName>();
         return milp_arc_flow(instance, parameters);
 
+    } else if (algorithm == "milp-set-partitioning") {
+        MilpSetPartitioningParameters parameters;
+        read_args(parameters, vm);
+        if (vm.count("solver"))
+            parameters.solver = vm["solver"].as<mathoptsolverscmake::SolverName>();
+        if (vm.count("maximum-number-of-columns"))
+            parameters.maximum_number_of_columns = vm["maximum-number-of-columns"].as<int64_t>();
+        return milp_set_partitioning(instance, parameters);
+
     } else if (algorithm == "brute-force") {
         Parameters parameters;
         read_args(parameters, vm);
@@ -176,6 +186,7 @@ int main(int argc, char *argv[])
 
         ("solver,", po::value<mathoptsolverscmake::SolverName>(), "set solver")
         ("source-first-branching,", po::value<bool>(), "column generation: fix the arcs from the source")
+        ("maximum-number-of-columns,", po::value<int64_t>(), "set-partitioning MILP: maximum number of columns")
         ("maximum-number-of-iterations,", po::value<int64_t>(), "Maximum number of iterations (local search)")
         ;
     po::variables_map vm;
