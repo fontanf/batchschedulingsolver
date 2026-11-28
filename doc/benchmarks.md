@@ -10,6 +10,7 @@ python3 scripts/download_data.py --archives benchmarks
 | [`queiroga2020`](#queiroga2020) | $1 \mid \text{p-batch}, B, \text{size}\_j, r_j \mid \sum w_j T_j$ | 810 (1,364 files) | `queiroga2020` | `data/data_single_twt.csv` |
 | [`alfieri2021`](#alfieri2021) | $1 \mid \text{p-batch}, B, \text{size}\_j \mid \sum C_j$ | 320 | `alfieri2021` | `data/data_single_tct.csv` (no values yet) |
 | [`chen2011`](#chen2011) | $1 \mid \text{p-batch}, B, \text{size}\_j \mid C_{\max}$ | 4,200 | `chen2011` | `data/data_single_makespan.csv` |
+| [`yang2022`](#yang2022) | $1 \mid \text{p-batch}, B, \text{size}\_j, \text{incompatible} \mid \sum w_j C_j$ | 880 | `yang2022` | `data/data_single_families_twct.csv` |
 
 In all of them, the processing time of a batch is the largest processing time of its jobs, the total size of the jobs of a batch must not exceed the capacity $B$ of the machine, and the sizes, processing times, weights, release dates and due dates are integers.
 
@@ -93,6 +94,32 @@ The release dates, due dates and deadlines are 0, and the weights are 1.
 **Format** (`--format chen2011`): XML (a .NET `DataSet`), with CRLF line endings: `Job` elements with `ID`, `Size`, `ProcessingTime`, `ReleaseTime`, `Weight`, `DueDate` and `Deadline`, and `Machine` elements with `ID` and `Capacity`, after an XML schema. The reader takes the jobs in the order of their `ID` (which must be 0, 1, 2, ...), one machine per `Machine` element, and sets the objective to the makespan. A due date of 0 means no due date, and a non-zero deadline is rejected (the repository doesn't support deadlines). It only supports this layout (elements without attributes whose children are simple elements), not general XML.
 
 **Reference values.** `data/data_single_makespan.csv` gives the optimal value of the 4,200 instances, all proved optimal by the arc-flow MILP (`milp-arc-flow`, see [`milp_arc_flow.md`](milp_arc_flow.md#results)): 4,195 within 60 s, and the 5 others within 65 s.
+
+## yang2022
+
+F. Yang, M. Davari, W. Wei, B. Hermans and R. Leus (2022). Scheduling a single parallel-batching machine with non-identical job sizes and incompatible job families. *European Journal of Operational Research*. [doi:10.1016/j.ejor.2022.03.027](https://doi.org/10.1016/j.ejor.2022.03.027). Preprint: [arXiv:2102.02002](https://arxiv.org/abs/2102.02002)
+
+**Problem.** $1 \mid \text{p-batch}, B, \text{size}\_j, \text{incompatible} \mid \sum w_j C_j$: single machine, non-identical job sizes, incompatible job families (a batch only contains jobs of the same family), total weighted completion time. The jobs of a family have the same processing time.
+
+**Origin.** The authors sent the instances and their results on request. The paper compares an assignment-based, a time-indexed and a set-partitioning formulation, a branch-and-price, and heuristics (a truncated branch-and-price, a column generation heuristic, a proximity search on the time-indexed formulation and a constraint programming model).
+
+**Generation** (Table 3 of the paper), as observed in the files, with $F$ the number of families, numbered from 1:
+* `K2008` (generation of Koh et al., 2008): $n \in \{20, 40, 60, 80, 100\}$, $F \in \{2, 4, 6, 10\}$, processing time of family $f$: $U(10 f, 10 f + 10)$, weights $U(1, 10)$, sizes $U(1, 10)$, $U(2, 4)$ or $U(4, 8)$, capacity $B = 10$: 600 instances;
+* `K2008u`: the same with $n \in \{120, 150\}$ and unit processing times: 240 instances;
+* `H2017` (generation of Ham, 2017): $n \in \{80, 100\}$, $F \in \{3, 5\}$, processing times $U(1, 15)$, weights $U(1, 10)$, sizes $U(1, 50)$, capacity $B = 50$: 40 instances.
+
+There are 10 instances per setting. The families have about $n / F$ jobs each, and the jobs are sorted by family.
+
+**Files.** `yang2022/K2008/n=<n>/2008_J_<n>_F_<F>_S_<a>-<b>_<i>.txt`, `yang2022/K2008u/Unit - <n>/2008_J_<n>_F_<F>_S_<a>-<b>_<i>.txt` and `yang2022/H2017/2001_J_<n>_F_<F>_S_1-50_<i>.txt`, where the sizes are $U(a, b)$ and $i \in \{0, \dots, 9\}$ (instance $i + 1$ in the results of the authors).
+
+**Format** (`--format yang2022`): each line gives, for a job, its id (0, 1, 2...), its family (from 0), its processing time, its weight and its size. The files don't give the capacity: the reader sets it from the beginning of the file name, 10 for `2008_` (`K2008` and `K2008u`) and 50 for `2001_` (`H2017`), and rejects the other names. The objective is set to the total flow time, equal to the total weighted completion time without release dates.
+
+**Reference values.** `data/data_single_families_twct.csv` gives, for each instance, the best solution value of all the methods of the results of the authors (`obj_values.xlsx`: the final values of the time-indexed formulation, the set-partitioning formulation and the branch-and-price, and of the heuristics). Four values of the file are not integers (for example 63302.99657, of a solver tolerance) and are rounded. The bound is:
+* the optimal value for $n \in \{20, 40\}$ (`K2008`), given by the authors;
+* the lower bound given with the results of the heuristics (column `LB`), rounded up, for $n \in \{80, 100\}$, `K2008u` and `H2017`;
+* none for $n = 60$.
+
+With `column-generation`, the 120 instances with $n = 20$ are solved to the optimal value of the authors (and proved optimal), which checks the reader, the capacity and the numbering of the instances.
 
 ## References
 

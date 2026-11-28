@@ -1,5 +1,6 @@
 #include "batchschedulingsolver/instance_builder.hpp"
 
+#include <filesystem>
 #include <map>
 #include <sstream>
 
@@ -199,6 +200,8 @@ void InstanceBuilder::read(
         read_queiroga2020(file);
     } else if (format == "chen2011") {
         read_chen2011(file);
+    } else if (format == "yang2022") {
+        read_yang2022(file, instance_path);
     } else {
         throw std::invalid_argument(
                 FUNC_SIGNATURE + ": "
@@ -479,4 +482,57 @@ void InstanceBuilder::read_chen2011(std::ifstream& file)
     }
 
     set_objective(Objective::Makespan);
+}
+
+void InstanceBuilder::read_yang2022(
+        std::ifstream& file,
+        const std::string& instance_path)
+{
+    // The file names are "<g>_J_<n>_F_<f>_S_<a>-<b>_<i>.txt", where <g> is
+    // 2008 for the instances generated as Koh et al. (2008) (sets K2008 and
+    // K2008u), with a capacity of 10, and 2001 for the instances generated as
+    // Ham (2017) (set H2017), with a capacity of 50.
+    const std::string file_name = std::filesystem::path(instance_path).filename().string();
+    Size capacity = -1;
+    if (file_name.rfind("2008_", 0) == 0) {
+        capacity = 10;
+    } else if (file_name.rfind("2001_", 0) == 0) {
+        capacity = 50;
+    } else {
+        throw std::invalid_argument(
+                FUNC_SIGNATURE + ": "
+                "unable to deduce the capacity from the file name "" + file_name + ""; "
+                "it must start with \"2008_\" or \"2001_\".");
+    }
+    set_number_of_machines(1);
+    MachineId machine_id = 0;
+    set_machine_capacity(machine_id, capacity);
+
+    JobId job_id = -1;
+    JobId number_of_jobs = 0;
+    FamilyId family_id = -1;
+    Time processing_time = -1;
+    Time weight = -1;
+    Size size = -1;
+    while (file >> job_id >> family_id >> processing_time >> weight >> size) {
+        if (job_id != number_of_jobs) {
+            throw std::invalid_argument(
+                    FUNC_SIGNATURE + ": "
+                    "the jobs must be numbered 0, 1, 2...; "
+                    "expected: " + std::to_string(number_of_jobs) + "; "
+                    "job_id: " + std::to_string(job_id) + ".");
+        }
+        add_job();
+        set_job_family(job_id, family_id);
+        set_job_processing_time(job_id, machine_id, processing_time);
+        set_job_weight(job_id, weight);
+        set_job_size(job_id, size);
+        number_of_jobs++;
+    }
+    if (!file.eof()) {
+        throw std::invalid_argument(
+                FUNC_SIGNATURE + ": "
+                "invalid line after job " + std::to_string(number_of_jobs - 1) + ".");
+    }
+    set_objective(Objective::TotalFlowTime);
 }

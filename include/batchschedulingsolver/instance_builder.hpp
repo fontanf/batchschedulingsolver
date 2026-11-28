@@ -95,6 +95,17 @@ private:
      */
     void read_chen2011(std::ifstream& file);
 
+    /**
+     * Read an instance from a file in 'yang2022' format (one line per job:
+     * id, family, processing time, weight and size).
+     *
+     * The files don't give the capacity: it is deduced from the name of the
+     * file, see doc/benchmarks.md.
+     */
+    void read_yang2022(
+            std::ifstream& file,
+            const std::string& instance_path);
+
     /*
      * Private attributes
      */
