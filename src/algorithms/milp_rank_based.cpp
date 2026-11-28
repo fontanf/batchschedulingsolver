@@ -356,6 +356,11 @@ Output batchschedulingsolver::milp_rank_based_three_index_no_starts(
 #ifdef HIGHS_FOUND
         Highs highs;
         mathoptsolverscmake::reduce_printout(highs);
+        // The objective values are integers, so an absolute gap below 1
+        // proves optimality, while the default relative gap of HiGHS
+        // (1e-4) may not be reached.
+        highs.setOptionValue("mip_rel_gap", 0.0);
+        highs.setOptionValue("mip_abs_gap", 1.0 - 1e-6);
         mathoptsolverscmake::set_time_limit(highs, parameters.timer.remaining_time());
         mathoptsolverscmake::set_log_file(highs, "highs.log");
         mathoptsolverscmake::load(highs, milp_model.model);
@@ -979,6 +984,11 @@ Output batchschedulingsolver::milp_rank_based_three_index(
 #ifdef HIGHS_FOUND
         Highs highs;
         mathoptsolverscmake::reduce_printout(highs);
+        // The objective values are integers, so an absolute gap below 1
+        // proves optimality, while the default relative gap of HiGHS
+        // (1e-4) may not be reached.
+        highs.setOptionValue("mip_rel_gap", 0.0);
+        highs.setOptionValue("mip_abs_gap", 1.0 - 1e-6);
         mathoptsolverscmake::set_time_limit(highs, parameters.timer.remaining_time());
         mathoptsolverscmake::set_log_file(highs, "highs.log");
         mathoptsolverscmake::load(highs, milp_model.model);
@@ -1507,6 +1517,11 @@ Output batchschedulingsolver::milp_rank_based_two_index_no_starts(
 #ifdef HIGHS_FOUND
         Highs highs;
         mathoptsolverscmake::reduce_printout(highs);
+        // The objective values are integers, so an absolute gap below 1
+        // proves optimality, while the default relative gap of HiGHS
+        // (1e-4) may not be reached.
+        highs.setOptionValue("mip_rel_gap", 0.0);
+        highs.setOptionValue("mip_abs_gap", 1.0 - 1e-6);
         mathoptsolverscmake::set_time_limit(highs, parameters.timer.remaining_time());
         mathoptsolverscmake::set_log_file(highs, "highs.log");
         mathoptsolverscmake::load(highs, milp_model.model);
@@ -2107,6 +2122,11 @@ Output batchschedulingsolver::milp_rank_based_two_index(
 #ifdef HIGHS_FOUND
         Highs highs;
         mathoptsolverscmake::reduce_printout(highs);
+        // The objective values are integers, so an absolute gap below 1
+        // proves optimality, while the default relative gap of HiGHS
+        // (1e-4) may not be reached.
+        highs.setOptionValue("mip_rel_gap", 0.0);
+        highs.setOptionValue("mip_abs_gap", 1.0 - 1e-6);
         mathoptsolverscmake::set_time_limit(highs, parameters.timer.remaining_time());
         mathoptsolverscmake::set_log_file(highs, "highs.log");
         mathoptsolverscmake::load(highs, milp_model.model);
